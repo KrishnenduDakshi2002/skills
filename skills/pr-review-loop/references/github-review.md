@@ -16,7 +16,7 @@ Pin the base as well as the head. A changed parent layer can alter a child's dif
 
 Before every external write, recheck relevant heads and discussion. If they changed, refresh the evidence and intended action first. After a successful write, record its returned ID/URL and verify the remote result. On an ambiguous network error, inspect GitHub before retrying.
 
-Reply in the original inline thread where possible. State the disposition first, then the evidence:
+Reply in the original inline thread where possible. Open with the disposition, a colon, and one plain sentence the owner understands without reading the code: for a fix, what the code now does differently; otherwise, why nothing changed. Keep that sentence free of code names, file paths and jargon, and on its own paragraph; review tools such as Layers show it beside the comment as the change's explanation. Then, after a blank line, the evidence:
 
 - **Fixed:** the commit and the verification that covers it.
 - **False positive:** the code path that disproves the claim.
